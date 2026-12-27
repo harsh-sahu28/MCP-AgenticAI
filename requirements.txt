@@ -1,0 +1,6 @@
+langchain-ollama # package that can create AI agents with ollama
+ollama # application that can hold LLM
+langgraph # tech behind connecting the tool and llm
+langchain #package for creating AI agent
+fastmcp #this package allows you to create and manage mcp servers, app
+langchain-mcp-adapters #this package allows you to import and run mcp tools
